@@ -29,7 +29,7 @@ Integrity becomes visible when **h(t) (12 o’clock)**—the arena—throws coll
 
 At **ΔS (center)**, integrity is the survival ledger. Chappelle has survived multiple epochs—1990s edgy comic, 2000s recluse, 2010s Netflix philosopher. The ledger shows scars and survivals, but the through-line is: he controls his narrative, not the industry.
 
-At **θ′ (3 o’clock)**, the update: integrity gets written as myth. Whether you agree with him or not, the tale is: “Chappelle didn’t sell out.”
+At **θ′ (3 o’clock)**, the update: integrity gets written as myth. Whether you agree with him or not, the tale is: “Chappelle didn’t [sell out](https://en.wikipedia.org/wiki/Selling_out).” (can't say the same for KD)
 
 ---
 
